@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="Google Nano Banana 3">
+<rect width="960" height="480" rx="20" fill="#f8fafc"/>
+<rect x="28" y="28" width="904" height="424" rx="16" fill="#fff" stroke="#dbe4ee"/>
+<g font-family="Arial, sans-serif" fill="#152238">
+<rect x="54" y="56" width="7" height="61" rx="3" fill="#7c3aed"/>
+<text x="78" y="78" font-size="14" font-weight="700" letter-spacing="1.6" fill="#7c3aed">FROM FLAT IMAGE TO EDITABLE ASSETS</text>
+<text x="78" y="113" font-size="32" font-weight="700">Google Nano Banana 3</text>
+<rect x="56" y="153" width="248" height="100" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><circle cx="82" cy="178" r="12" fill="#7c3aed"/><text x="82" y="182" fill="white" text-anchor="middle" font-size="11" font-weight="700">1</text><text x="74" y="211" font-size="21" font-weight="700">Input image</text><text x="74" y="233" font-size="15" fill="#526174">Select an object</text><path d="M316 203 h27 m-7 -7 7 7 -7 7" stroke="#7c3aed" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="356" y="153" width="248" height="100" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><circle cx="382" cy="178" r="12" fill="#7c3aed"/><text x="382" y="182" fill="white" text-anchor="middle" font-size="11" font-weight="700">2</text><text x="374" y="211" font-size="21" font-weight="700">Separate layers</text><text x="374" y="233" font-size="15" fill="#526174">Edit text / color</text><path d="M616 203 h27 m-7 -7 7 7 -7 7" stroke="#7c3aed" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="656" y="153" width="248" height="100" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><circle cx="682" cy="178" r="12" fill="#7c3aed"/><text x="682" y="182" fill="white" text-anchor="middle" font-size="11" font-weight="700">3</text><text x="674" y="211" font-size="21" font-weight="700">Export assets</text><text x="674" y="233" font-size="15" fill="#526174">PNG / layered SVG</text>
+<path d="M56 282 H904" stroke="#e2e8f0"/>
+<text x="56" y="329" font-size="29" font-weight="700" fill="#7c3aed">Object-level</text><text x="56" y="353" font-size="15" fill="#526174">Targeted edits</text>
+<text x="356" y="329" font-size="29" font-weight="700" fill="#7c3aed">8K</text><text x="356" y="353" font-size="15" fill="#526174">Upscaling supported</text>
+<text x="656" y="329" font-size="29" font-weight="700" fill="#7c3aed">C2PA + SynthID</text><text x="656" y="353" font-size="15" fill="#526174">Content provenance</text>
+<text x="56" y="405" font-size="14" fill="#64748b">Source: Google and Google Cloud, Dec 8 · availability varies by product</text>
+<text x="56" y="429" font-size="12" fill="#64748b">TECH BRIEFING · 2026-12-11 · ORIGINAL EXPLANATORY DIAGRAM</text>
+</g></svg>
